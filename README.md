@@ -1,48 +1,126 @@
-# Hi 👋, I'm D Sushan Rai
+<h1 align="center">Hi 👋, I'm D Sushan Rai</h1>
+<h3 align="center">M.Sc Data Science Student | AI & Machine Learning Enthusiast</h3>
 
-## About Me
-- 🎓 Computer Science Student
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and NLP
-- 💻 Learning Python, Java, Tableau, and Deep Learning
-- 🌱 Currently working on AI and Financial Risk Analytics projects
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=00C2FF&center=true&vCenter=true&width=600&lines=Artificial+Intelligence;Machine+Learning;Deep+Learning;Natural+Language+Processing;Python+Developer;Data+Science+Student" />
+</p>
 
-## Skills
-- Python
-- Java
-- Machine Learning
+---
+
+## 🚀 About Me
+
+🎓 M.Sc Data Science Student at Christ University
+
+💻 Passionate about Artificial Intelligence, Machine Learning, Deep Learning and NLP
+
+🌱 Currently learning
 - Deep Learning
-- Natural Language Processing
+- NLP
 - Tableau
-- SQL
+- Explainable AI
 
-## Projects
-### AI-Powered Financial Risk Analytics System
+🔭 Current Projects
+- AI-Powered Financial Risk Analytics System
+- Social Media Text Processing using NLP
+
+---
+
+## 🛠️ Languages and Tools
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://skillicons.dev/icons?i=java" />
+<img src="https://skillicons.dev/icons?i=mysql" />
+<img src="https://skillicons.dev/icons?i=git" />
+<img src="https://skillicons.dev/icons?i=github" />
+<img src="https://skillicons.dev/icons?i=vscode" />
+<img src="https://skillicons.dev/icons?i=tensorflow" />
+
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=d-sushan-rai&show_icons=true&theme=tokyonight"/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d-sushan-rai&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=d-sushan-rai&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=d-sushan-rai&theme=tokyo-night"/>
+
+</p>
+
+---
+
+## 💼 Projects
+
+### 🤖 AI-Powered Financial Risk Analytics System
+
 - Stock Price Prediction
 - Credit Risk Analysis
 - Explainable AI
 
-### Social Media Text Processing
+---
+
+### 📱 Social Media Text Processing
+
 - Text Preprocessing
 - Sentiment Analysis
 - NLP using Python
 
-## Connect with Me
-- GitHub: https://github.com/d-sushan-rai
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=d-sushan-rai&theme=onedark&row=1&column=6"/>
+
+</p>
 
 ---
-⭐ Thanks for visiting my profile!
 
-<!--
-**d-sushan-rai/d-sushan-rai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📫 Connect with Me
 
-Here are some ideas to get you started:
+📧 Email: your-email@example.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 LinkedIn:
+https://www.linkedin.com/in/sushanrai
+
+🐙 GitHub:
+https://github.com/d-sushan-rai
+
+---
+
+## 👀 Profile Views
+
+<p align="left">
+
+<img src="https://komarev.com/ghpvc/?username=d-sushan-rai&label=Profile%20Views&color=0e75b6&style=flat"/>
+
+</p>
+
+---
+
+### ⭐ Thanks for visiting my profile!
