@@ -23,18 +23,19 @@
 
 Repository metrics are refreshed from public GitHub metadata when values change. The streak card uses an external service; [view native GitHub activity](https://github.com/d-sushan-rai#js-contribution-activity) if the streak card is unavailable.
 
-## `02 / SELECTED PROJECTS`
+## `02 / FEATURED BUILDS`
 
-### Public repository
+<img src="assets/medical-typing-v1.svg" width="100%" alt="Medical Domain RAG prototype — public repository not yet uploaded"/>
 
-<a href="https://github.com/d-sushan-rai/AI-Financial-Risk-Analytics"><img src="assets/finance-typing-v2.svg" width="100%" alt="AI Financial Risk Analytics — open repository"/></a>
+**Medical Domain RAG Prototype** — A local medical-domain question-answering prototype featuring domain routing, Sentence Transformer retrieval, calibrated context validation and Ollama-based local generation. *Public repository will be uploaded later.*
+
+<img src="assets/knowledge-typing-v1.svg" width="100%" alt="AI LibraryVerse — public repository not yet uploaded"/>
+
+**AI LibraryVerse** — An AI-powered knowledge exploration application. *Public repository will be uploaded later.*
+
+<a href="https://github.com/d-sushan-rai/AI-Financial-Risk-Analytics"><img src="assets/finance-typing-v3.svg" width="100%" alt="AI Financial Risk Analytics — open public repository"/></a>
 
 **[AI Financial Risk Analytics](https://github.com/d-sushan-rai/AI-Financial-Risk-Analytics)** — An educational machine-learning and Streamlit project for stock trend classification and financial data visualization, including model predictions and probability displays.
-
-### Research and development
-
-- **Medical Domain RAG Prototype** — Domain routing, semantic retrieval, calibrated context validation and local generation with Ollama. Public repository not yet available.
-- **AI LibraryVerse** — AI knowledge exploration application. Public repository not yet available.
 
 [Explore public repositories](https://github.com/d-sushan-rai?tab=repositories)
 
@@ -73,6 +74,6 @@ The [GitHub Actions workflow](.github/workflows/snake.yml) is configured to gene
 
 [**GitHub**](https://github.com/d-sushan-rai) &nbsp;•&nbsp; [**LinkedIn**](https://www.linkedin.com/in/sushanrai)
 
-<img src="assets/footer-typing-v2.svg" width="100%" alt="Always learning. Always building." />
+<img src="assets/footer-typing-v3.svg" width="100%" alt="Always learning. Always building." />
 
 </div>
