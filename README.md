@@ -19,11 +19,9 @@
 
 <img width="78%" src="https://streak-stats.demolab.com?user=d-sushan-rai&background=020617&border=2563EB&ring=38BDF8&fire=67E8F9&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=93C5FD&dates=93C5FD" alt="GitHub contribution streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=d-sushan-rai&bg_color=020617&color=93c5fd&line=38bdf8&point=67e8f9&area=true&hide_border=false" alt="GitHub contribution activity graph"/>
-
 </div>
 
-Repository metrics are refreshed from public GitHub metadata when values change. The contribution charts use external services; [view native GitHub activity](https://github.com/d-sushan-rai#js-contribution-activity) if a chart is unavailable.
+Repository metrics are refreshed from public GitHub metadata when values change. The streak card uses an external service; [view native GitHub activity](https://github.com/d-sushan-rai#js-contribution-activity) if the streak card is unavailable.
 
 ## `02 / SELECTED PROJECTS`
 
