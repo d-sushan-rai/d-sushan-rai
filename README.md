@@ -1,126 +1,83 @@
-<h1 align="center">Hi 👋, I'm D Sushan Rai</h1>
-<h3 align="center">M.Sc Data Science Student | AI & Machine Learning Enthusiast</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=00C2FF&center=true&vCenter=true&width=600&lines=Artificial+Intelligence;Machine+Learning;Deep+Learning;Natural+Language+Processing;Python+Developer;Data+Science+Student" />
-</p>
+<img src="assets/header.svg" width="100%" alt="D Sushan Rai — GenAI and Data Science terminal header"/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=850&color=38BDF8&center=true&vCenter=true&width=800&lines=Aspiring+GenAI+%26+AI+Engineer;Building+LLM+%26+RAG+Applications;Machine+Learning+%7C+NLP+%7C+Data+Science" alt="Animated developer introduction" />
 
-## 🚀 About Me
+[![GitHub](https://img.shields.io/badge/GitHub-d--sushan--rai-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d-sushan-rai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushanrai)
+![Profile visitors](https://komarev.com/ghpvc/?username=d-sushan-rai&color=2563eb&style=for-the-badge&label=VISITORS)
 
-🎓 M.Sc Data Science Student at Christ University
+<img src="assets/profile.svg" width="100%" alt="Terminal-style profile: education, interests and technologies"/>
 
-💻 Passionate about Artificial Intelligence, Machine Learning, Deep Learning and NLP
+</div>
 
-🌱 Currently learning
-- Deep Learning
-- NLP
-- Tableau
-- Explainable AI
+## `01 / GITHUB TELEMETRY`
 
-🔭 Current Projects
-- AI-Powered Financial Risk Analytics System
-- Social Media Text Processing using NLP
+<div align="center">
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=d-sushan-rai&show_icons=true&hide_border=false&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=67e8f9&border_color=2563eb" alt="Live public GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d-sushan-rai&layout=compact&hide_border=false&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&border_color=2563eb" alt="Live public repository language distribution"/>
 
-## 🛠️ Languages and Tools
+<img width="78%" src="https://streak-stats.demolab.com?user=d-sushan-rai&background=020617&border=2563EB&ring=38BDF8&fire=67E8F9&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=93C5FD&dates=93C5FD" alt="Live GitHub contribution streak"/>
 
-<p align="left">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=d-sushan-rai&bg_color=020617&color=93c5fd&line=38bdf8&point=67e8f9&area=true&hide_border=false" alt="Live contribution activity graph"/>
 
-<img src="https://skillicons.dev/icons?i=python" />
-<img src="https://skillicons.dev/icons?i=java" />
-<img src="https://skillicons.dev/icons?i=mysql" />
-<img src="https://skillicons.dev/icons?i=git" />
-<img src="https://skillicons.dev/icons?i=github" />
-<img src="https://skillicons.dev/icons?i=vscode" />
-<img src="https://skillicons.dev/icons?i=tensorflow" />
+</div>
 
-</p>
+> These charts read GitHub activity dynamically from third-party providers. They do not contain manually invented numbers; occasional service outages or rate limits may temporarily affect their display.
 
----
+## `02 / FEATURED BUILDS`
 
-## 📊 GitHub Stats
+<img src="assets/medical.svg" width="100%" alt="Medical Domain RAG prototype — local project; public repo not yet linked"/>
 
-<p align="center">
+**Medical Domain RAG Prototype** — A local medical-domain question-answering prototype featuring routing, Sentence Transformer retrieval, calibrated context validation and Ollama-based local generation. *Public repository link not available.*
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=d-sushan-rai&show_icons=true&theme=tokyonight"/>
+<img src="assets/knowledge.svg" width="100%" alt="AI LibraryVerse — AI knowledge application; public repo not yet linked"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d-sushan-rai&layout=compact&theme=tokyonight"/>
+**AI LibraryVerse** — An AI knowledge application. *Public repository link not available.*
 
-</p>
+<a href="https://github.com/d-sushan-rai/AI-Financial-Risk-Analytics"><img src="assets/finance.svg" width="100%" alt="Open the AI Financial Risk Analytics GitHub repository"/></a>
 
----
+**[AI Financial Risk Analytics](https://github.com/d-sushan-rai/AI-Financial-Risk-Analytics)** — Python, Streamlit, scikit-learn and XGBoost-based market analytics with predictive classification and visualizations.
 
-## 🔥 GitHub Streak
+[Browse my public repositories](https://github.com/d-sushan-rai?tab=repositories)
 
-<p align="center">
+## `03 / TECHNOLOGY MATRIX`
 
-<img src="https://streak-stats.demolab.com?user=d-sushan-rai&theme=tokyonight"/>
+**Programming & development**
 
-</p>
+<img src="https://skillicons.dev/icons?i=python,java,mysql,git,github,vscode&theme=dark" alt="Python, Java, MySQL, Git, GitHub, VS Code"/>
 
----
+**AI, machine learning & language systems**
 
-## 📈 Contribution Graph
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="TensorFlow, PyTorch, scikit-learn"/>
 
-<p align="center">
+`Pandas` · `NumPy` · `Sentence Transformers` · `Ollama` · `NLP` · `SHAP`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=d-sushan-rai&theme=tokyo-night"/>
+**Frameworks, analytics & distributed data**
 
-</p>
+<img src="https://skillicons.dev/icons?i=flask,django&theme=dark" alt="Flask, Django"/>
 
----
+`Streamlit` · `Power BI` · `Tableau` · `Hadoop` · `MapReduce`
 
-## 💼 Projects
+## `04 / CONTRIBUTION ENGINE`
 
-### 🤖 AI-Powered Financial Risk Analytics System
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake.svg"/>
+  <img width="100%" src="assets/snake.svg" alt="Blue GitHub contribution snake animation. Generated by GitHub Actions."/>
+</picture>
+</div>
 
-- Stock Price Prediction
-- Credit Risk Analysis
-- Explainable AI
+The scheduled [GitHub Actions workflow](.github/workflows/snake.yml) regenerates the animation from real public GitHub contributions. Until the first successful run, this section shows a setup placeholder.
 
----
+## `05 / CONNECT`
 
-### 📱 Social Media Text Processing
+<div align="center">
 
-- Text Preprocessing
-- Sentiment Analysis
-- NLP using Python
+[**GitHub**](https://github.com/d-sushan-rai) &nbsp;•&nbsp; [**LinkedIn**](https://www.linkedin.com/in/sushanrai)
 
----
+<img src="assets/footer.svg" width="100%" alt="Always learning. Always building." />
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=d-sushan-rai&theme=onedark&row=1&column=6"/>
-
-</p>
-
----
-
-## 📫 Connect with Me
-
-📧 Email: your-email@example.com
-
-💼 LinkedIn:
-https://www.linkedin.com/in/sushanrai
-
-🐙 GitHub:
-https://github.com/d-sushan-rai
-
----
-
-## 👀 Profile Views
-
-<p align="left">
-
-<img src="https://komarev.com/ghpvc/?username=d-sushan-rai&label=Profile%20Views&color=0e75b6&style=flat"/>
-
-</p>
-
----
-
-### ⭐ Thanks for visiting my profile!
+</div>
