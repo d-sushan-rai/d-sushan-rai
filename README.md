@@ -7,7 +7,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-d--sushan--rai-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d-sushan-rai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushanrai)
 
-<img src="assets/portrait-multicolor-hd-v3.webp" width="30%" alt="Multicolor ASCII portrait of D Sushan Rai"/> <img src="assets/profile.svg" width="66%" alt="Terminal-style profile: education, interests and technologies"/>
+<img src="assets/portrait-multicolor-fx-v1.svg" width="30%" alt="Multicolor ASCII portrait of D Sushan Rai"/> <img src="assets/profile.svg" width="66%" alt="Terminal-style profile: education, interests and technologies"/>
 
 </div>
 
