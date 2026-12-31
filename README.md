@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushanrai)
 ![Profile visitors](https://komarev.com/ghpvc/?username=d-sushan-rai&color=2563eb&style=for-the-badge&label=VISITORS)
 
-<img src="assets/portrait.svg" width="30%" alt="Multicolor ASCII portrait of D Sushan Rai"/> <img src="assets/profile.svg" width="66%" alt="Terminal-style profile: education, interests and technologies"/>
+<img src="assets/portrait-multicolor-hd-v3.webp" width="30%" alt="Multicolor ASCII portrait of D Sushan Rai"/> <img src="assets/profile.svg" width="66%" alt="Terminal-style profile: education, interests and technologies"/>
 
 </div>
 
