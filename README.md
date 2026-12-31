@@ -6,42 +6,39 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-d--sushan--rai-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d-sushan-rai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushanrai)
-![Profile visitors](https://komarev.com/ghpvc/?username=d-sushan-rai&color=2563eb&style=for-the-badge&label=VISITORS)
 
 <img src="assets/portrait-multicolor-hd-v3.webp" width="30%" alt="Multicolor ASCII portrait of D Sushan Rai"/> <img src="assets/profile.svg" width="66%" alt="Terminal-style profile: education, interests and technologies"/>
 
 </div>
 
-## `01 / GITHUB TELEMETRY`
+## `01 / GITHUB ACTIVITY`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=d-sushan-rai&show_icons=true&hide_border=false&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=67e8f9&border_color=2563eb" alt="Live public GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d-sushan-rai&layout=compact&hide_border=false&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&border_color=2563eb" alt="Live public repository language distribution"/>
+<img src="assets/repository-metrics.svg" width="100%" alt="Public GitHub metrics: 3 repositories, 0 stars, 0 forks; one Python repository and one without a detected primary language outside the profile repository."/>
 
-<img width="78%" src="https://streak-stats.demolab.com?user=d-sushan-rai&background=020617&border=2563EB&ring=38BDF8&fire=67E8F9&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=93C5FD&dates=93C5FD" alt="Live GitHub contribution streak"/>
+<img width="78%" src="https://streak-stats.demolab.com?user=d-sushan-rai&background=020617&border=2563EB&ring=38BDF8&fire=67E8F9&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=93C5FD&dates=93C5FD" alt="GitHub contribution streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=d-sushan-rai&bg_color=020617&color=93c5fd&line=38bdf8&point=67e8f9&area=true&hide_border=false" alt="Live contribution activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=d-sushan-rai&bg_color=020617&color=93c5fd&line=38bdf8&point=67e8f9&area=true&hide_border=false" alt="GitHub contribution activity graph"/>
 
 </div>
 
-> These charts read GitHub activity dynamically from third-party providers. They do not contain manually invented numbers; occasional service outages or rate limits may temporarily affect their display.
+Repository metrics are refreshed from public GitHub metadata when values change. The contribution charts use external services; [view native GitHub activity](https://github.com/d-sushan-rai#js-contribution-activity) if a chart is unavailable.
 
-## `02 / FEATURED BUILDS`
+## `02 / SELECTED PROJECTS`
 
-<img src="assets/medical.svg" width="100%" alt="Medical Domain RAG prototype — local project; public repo not yet linked"/>
+### Public repository
 
-**Medical Domain RAG Prototype** — A local medical-domain question-answering prototype featuring routing, Sentence Transformer retrieval, calibrated context validation and Ollama-based local generation. *Public repository link not available.*
+<a href="https://github.com/d-sushan-rai/AI-Financial-Risk-Analytics"><img src="assets/finance.svg" width="100%" alt="AI Financial Risk Analytics — open repository"/></a>
 
-<img src="assets/knowledge.svg" width="100%" alt="AI LibraryVerse — AI knowledge application; public repo not yet linked"/>
+**[AI Financial Risk Analytics](https://github.com/d-sushan-rai/AI-Financial-Risk-Analytics)** — An educational machine-learning and Streamlit project for stock trend classification and financial data visualization, including model predictions and probability displays.
 
-**AI LibraryVerse** — An AI knowledge application. *Public repository link not available.*
+### Research and development
 
-<a href="https://github.com/d-sushan-rai/AI-Financial-Risk-Analytics"><img src="assets/finance.svg" width="100%" alt="Open the AI Financial Risk Analytics GitHub repository"/></a>
+- **Medical Domain RAG Prototype** — Domain routing, semantic retrieval, calibrated context validation and local generation with Ollama. Public repository not yet available.
+- **AI LibraryVerse** — AI knowledge exploration application. Public repository not yet available.
 
-**[AI Financial Risk Analytics](https://github.com/d-sushan-rai/AI-Financial-Risk-Analytics)** — Python, Streamlit, scikit-learn and XGBoost-based market analytics with predictive classification and visualizations.
-
-[Browse my public repositories](https://github.com/d-sushan-rai?tab=repositories)
+[Explore public repositories](https://github.com/d-sushan-rai?tab=repositories)
 
 ## `03 / TECHNOLOGY MATRIX`
 
@@ -61,7 +58,7 @@
 
 `Streamlit` · `Power BI` · `Tableau` · `Hadoop` · `MapReduce`
 
-## `04 / CONTRIBUTION ENGINE`
+## `04 / CONTRIBUTIONS`
 
 <div align="center">
 <picture>
@@ -70,7 +67,7 @@
 </picture>
 </div>
 
-The scheduled [GitHub Actions workflow](.github/workflows/snake.yml) regenerates the animation from real public GitHub contributions. Until the first successful run, this section shows a setup placeholder.
+The [GitHub Actions workflow](.github/workflows/snake.yml) is configured to generate an animation from real public contributions. The animation appears after its first successful run.
 
 ## `05 / CONNECT`
 
