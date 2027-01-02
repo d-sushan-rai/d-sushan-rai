@@ -62,11 +62,11 @@ Repository metrics are refreshed from public GitHub metadata when values change.
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake.svg"/>
-  <img width="100%" src="assets/snake.svg" alt="GitHub contribution snake animation or workflow status."/>
+  <img width="100%" src="assets/snake.svg" alt="GitHub contribution snake animation."/>
 </picture>
 </div>
 
-The [GitHub Actions workflow](.github/workflows/snake.yml) is configured to generate an animation from real public contributions. The animation appears after its first successful run.
+The [GitHub Actions workflow](.github/workflows/snake.yml) generates and refreshes this animation from public GitHub contributions.
 
 ## `05 / CONNECT`
 
